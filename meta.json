@@ -1,0 +1,281 @@
+{
+ "id": "w219",
+ "repo": "tobashinsekijo",
+ "repository": "https://github.com/boku-kai/tobashinsekijo",
+ "title": "東坡真跡帖",
+ "writer": "蘇軾",
+ "script": "行書",
+ "era": "北宋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/853070",
+   "title": "東坡真跡帖",
+   "year": 1881,
+   "source": "https://dl.ndl.go.jp/pid/853070",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/853070/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/853070/images/002-1.jpg",
+     "thumb": "ndl/853070/thumbs/002-1.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000002",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      1485,
+      86,
+      1340,
+      2983
+     ]
+    },
+    {
+     "file": "ndl/853070/images/002-2.jpg",
+     "thumb": "ndl/853070/thumbs/002-2.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000002",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      176,
+      86,
+      1309,
+      2983
+     ]
+    },
+    {
+     "file": "ndl/853070/images/003-1.jpg",
+     "thumb": "ndl/853070/thumbs/003-1.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000003",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      1485,
+      113,
+      1259,
+      2983
+     ]
+    },
+    {
+     "file": "ndl/853070/images/003-2.jpg",
+     "thumb": "ndl/853070/thumbs/003-2.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000003",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      104,
+      113,
+      1381,
+      2983
+     ]
+    },
+    {
+     "file": "ndl/853070/images/004-1.jpg",
+     "thumb": "ndl/853070/thumbs/004-1.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000004",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      1485,
+      107,
+      1262,
+      2983
+     ]
+    },
+    {
+     "file": "ndl/853070/images/004-2.jpg",
+     "thumb": "ndl/853070/thumbs/004-2.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000004",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      113,
+      107,
+      1372,
+      2983
+     ]
+    },
+    {
+     "file": "ndl/853070/images/005-1.jpg",
+     "thumb": "ndl/853070/thumbs/005-1.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000005",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      1485,
+      104,
+      1304,
+      2980
+     ]
+    },
+    {
+     "file": "ndl/853070/images/005-2.jpg",
+     "thumb": "ndl/853070/thumbs/005-2.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000005",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      119,
+      104,
+      1366,
+      2980
+     ]
+    },
+    {
+     "file": "ndl/853070/images/006-1.jpg",
+     "thumb": "ndl/853070/thumbs/006-1.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000006",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      1485,
+      107,
+      1271,
+      2980
+     ]
+    },
+    {
+     "file": "ndl/853070/images/006-2.jpg",
+     "thumb": "ndl/853070/thumbs/006-2.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000006",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      122,
+      107,
+      1363,
+      2980
+     ]
+    },
+    {
+     "file": "ndl/853070/images/007-1.jpg",
+     "thumb": "ndl/853070/thumbs/007-1.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000007",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      1485,
+      104,
+      1280,
+      2980
+     ]
+    },
+    {
+     "file": "ndl/853070/images/007-2.jpg",
+     "thumb": "ndl/853070/thumbs/007-2.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000007",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      113,
+      104,
+      1372,
+      2980
+     ]
+    },
+    {
+     "file": "ndl/853070/images/008-1.jpg",
+     "thumb": "ndl/853070/thumbs/008-1.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000008",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      1485,
+      119,
+      1322,
+      2980
+     ]
+    },
+    {
+     "file": "ndl/853070/images/008-2.jpg",
+     "thumb": "ndl/853070/thumbs/008-2.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000008",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      152,
+      119,
+      1333,
+      2980
+     ]
+    },
+    {
+     "file": "ndl/853070/images/009-1.jpg",
+     "thumb": "ndl/853070/thumbs/009-1.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000009",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      1485,
+      95,
+      1322,
+      2986
+     ]
+    },
+    {
+     "file": "ndl/853070/images/009-2.jpg",
+     "thumb": "ndl/853070/thumbs/009-2.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000009",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      173,
+      95,
+      1312,
+      2986
+     ]
+    },
+    {
+     "file": "ndl/853070/images/010-1.jpg",
+     "thumb": "ndl/853070/thumbs/010-1.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000010",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      1485,
+      116,
+      1367,
+      3004
+     ]
+    },
+    {
+     "file": "ndl/853070/images/010-2.jpg",
+     "thumb": "ndl/853070/thumbs/010-2.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/853070/R0000010",
+     "width": 2980,
+     "height": 3222,
+     "rect": [
+      98,
+      116,
+      1387,
+      3004
+     ]
+    }
+   ]
+  }
+ ]
+}
